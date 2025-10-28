@@ -1,5 +1,4 @@
-from crud_1 import crear, leer, actualizar, eliminar
-
+from crud import crear, leer, actualizar, eliminar
 def menu():
     while True:
         print("\n--- Menú ---")
@@ -8,7 +7,8 @@ def menu():
         print("3. Actualizar registro")
         print("4. Eliminar registro")
         print("5. Salir")
-        opcion=input("Ingrese una opción del 1-5: ")
+
+        opcion=int(input("Ingrese una opción del 1-5: "))
         if opcion==1:
             crear()
         elif opcion==2:
@@ -22,5 +22,4 @@ def menu():
             break
         else:
             print("Opción inválida. Intenta de nuevo")
-if ___name___=="__main__":
-    menu()
+menu()
